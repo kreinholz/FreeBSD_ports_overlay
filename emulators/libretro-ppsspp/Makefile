@@ -1,14 +1,14 @@
-PORTNAME=		ppsspp
-PKGNAMEPREFIX=		libretro-
+PORTNAME=	ppsspp
+PKGNAMEPREFIX=	libretro-
 
-COMMENT=		Libretro core for games/retroarch
-MASTERDIR=		${.CURDIR}/../ppsspp
+COMMENT=	Libretro core for PPSSPP PSP emulator
+MASTERDIR=	${.CURDIR}/../ppsspp
 
-PPSSPP_SLAVE=		libretro
+PPSSPP_SLAVE=	libretro
 
-PLIST=
-PLIST_FILES=		lib/libretro/${PORTNAME}_libretro.so
+PLIST=	
+PLIST_FILES=	lib/libretro/${PORTNAME}_libretro.so
 
-OPTIONS_DEFINE=	
+OPTIONS_DEFINE= 
 
 .include "${MASTERDIR}/Makefile"
