@@ -34,13 +34,12 @@ LIB_DEPENDS=	libchdr.so:devel/libchdr \
 RUN_DEPENDS=	xdg-open:devel/xdg-utils
 
 USES=		cmake compiler:c++11-lib gl localbase:ldflags pkgconfig tar:xz
-		
+
 EXCLUDE=	libzip zlib
 USE_GL=		glew opengl
 CMAKE_ON=	${FREETYPE LIBCHDR LIBZIP MINIUPNPC RAPIDJSON SNAPPY \
-		ZSTD:L:S/^/USE_SYSTEM_/} BUILD_BUNDLED_FFMPEG \
-		USE_VULKAN_DISPLAY_KHR
-CMAKE_OFF=	USE_DISCORD
+		ZSTD:L:S/^/USE_SYSTEM_/} USE_VULKAN_DISPLAY_KHR
+CMAKE_OFF=	USE_DISCORD USE_SYSTEM_FFMPEG
 LDFLAGS+=	-Wl,--as-needed # ICE/SM/X11/Xext
 CONFLICTS_INSTALL=	${PORTNAME}-*
 EXTRACT_AFTER_ARGS=	${EXCLUDE:S,^,--exclude ,}

@@ -1,4 +1,3 @@
-PORTNAME=	azahar
 PKGNAMEPREFIX=	libretro-
 
 COMMENT=	Libretro core for Azahar 3DS emulator
