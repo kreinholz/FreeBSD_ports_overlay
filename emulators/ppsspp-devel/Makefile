@@ -1,5 +1,5 @@
 PORTNAME=	ppsspp
-PORTVERSION=	2.0..1.89.ge07b068
+PORTVERSION=	2.0.1.89.ge07b068
 CATEGORIES=	emulators
 
 MAINTAINER=	kreinholz@gmail.com
