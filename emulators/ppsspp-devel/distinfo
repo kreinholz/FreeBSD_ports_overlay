@@ -1,6 +1,6 @@
-TIMESTAMP = 1797969649
-SHA256 (hrydgard-ppsspp-2.0.2.0.gfacf1f4-facf1f4_GH0.tar.gz) = f1bdab9ad2277474e292b9794c78d1eecad304178276997edc5da77300cf8c38
-SIZE (hrydgard-ppsspp-2.0.2.0.gfacf1f4-facf1f4_GH0.tar.gz) = 30972809
+TIMESTAMP = 1798220175
+SHA256 (hrydgard-ppsspp-2.0.2.34.ge766734-e766734_GH0.tar.gz) = 5d992b2d1356392e5b20c73f3ed7293d42915aed39c01d0d56e034eca4726bd6
+SIZE (hrydgard-ppsspp-2.0.2.34.ge766734-e766734_GH0.tar.gz) = 30981005
 SHA256 (libretro-libretro-common-4ed412f88fedd38750c898f75178b4f7d15274fb_GH0.tar.gz) = 4d4e8be52a3022b82c9170bf5cea78ad6c3309d4f23d15b6390432b6452c8f54
 SIZE (libretro-libretro-common-4ed412f88fedd38750c898f75178b4f7d15274fb_GH0.tar.gz) = 4599694
 SHA256 (Kingcom-armips-v0.11.0-219-g62adab4_GH0.tar.gz) = 62f0887da464180afb4317f9e53086be7f46d8edde84494e3d7495d2423228de
